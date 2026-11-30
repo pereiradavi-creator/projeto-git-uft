@@ -1,4 +1,4 @@
-# Sistema de Inteligência Tributária — Dívida Ativa de Palmas (Sefin)
+# Sistema de Inteligência Tributária — Dívida Ativa de Palmas
 
 **Universidade Federal do Tocantins (UFT)**  
 **Curso:** Bacharelado Interdisciplinar em Inteligência Artificial (BIINAR)  
