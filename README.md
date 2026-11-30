@@ -83,8 +83,8 @@ A solução integra todo o ciclo de vida de dados e inteligência artificial do 
 ### Passo 1 — Clonar o repositório e configurar o ambiente virtual
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
-cd <NOME_DA_PASTA_DO_REPOSITORIO>
+git clone projeto-git-uft
+cd main
 
 python -m venv .venv
 source .venv/bin/activate        # Linux / macOS / Codespaces
