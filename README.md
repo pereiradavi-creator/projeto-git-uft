@@ -2,8 +2,8 @@
 
 **Universidade Federal do Tocantins (UFT)**  
 **Curso:** Bacharelado Interdisciplinar em Inteligência Artificial (BIINAR)  
-**Disciplina:** Eixo II — Projeto Integrador: Inteligência Tributária (Sefin Palmas) | 2026/2  
-**Tema:** Priorização da cobrança da dívida ativa de Palmas-TO (Opção D)  
+**Disciplina:** Eixo II — Projeto Integrador: Inteligência Tributária  
+**Tema:** Priorização da cobrança da dívida ativa de Palmas-TO
 **Coordenação:** Prof. Dr. David Nadler Prata  
 
 ---
