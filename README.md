@@ -147,7 +147,7 @@ python src/sprint5_retreino_sem_proxies.py
 
 | Sprint | Tema | Principais Artefatos no Repositório |
 | :--- | :--- | :--- |
-| **Sprint 0 e 1** | Concepção, Setup Ágil e Requisitos | Histórico de branches/PRs, requisitos e organização do repositório *(inserir link se houver doc em `/docs`)* |
+| **Sprint 0 e 1** | Concepção, Setup Ágil e Requisitos | Histórico de branches/PRs, requisitos e organização do repositório |
 | **Sprint 2** | Arquitetura de Dados e Banco | [`docs/arquitetura_dados.md`](docs/arquitetura_dados.md), [`docs/diagrama_ER.png`](docs/diagrama_ER.png), [`schema.sql`](schema.sql), [`src/banco.py`](src/banco.py), [`src/sprint_2_e3.py`](src/sprint_2_e3.py), [`notebooks/sprint_2_parte_1.ipynb`](notebooks/sprint_2_parte_1.ipynb), [`notebooks/sprint_2_parte_2_banco.ipynb`](notebooks/sprint_2_parte_2_banco.ipynb) |
 | **Sprint 3** | Pipeline ETL e EDA | [`src/coleta.py`](src/coleta.py), [`src/etl_sefin.py`](src/etl_sefin.py), [`docs/sprint_3.md`](docs/sprint_3.md), [`notebooks/sprint_3_engenharia_atributos.ipynb`](notebooks/sprint_3_engenharia_atributos.ipynb) |
 | **Sprint 4** | Modelo de IA e MVP | [`notebooks/sprint_4_modelos.ipynb`](notebooks/sprint_4_modelos.ipynb), [`models/`](models/), [`src/painel_app.py`](src/painel_app.py), [`docs/sprint_4.md`](docs/sprint_4.md), [`docs/relatorio_tecnico_entrega_4.pdf`](docs/relatorio_tecnico_entrega_4.pdf), [`docs/diario_de_bordo_sprint4.md`](docs/diario_de_bordo_sprint4.md) |
