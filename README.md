@@ -21,7 +21,7 @@ Projeto Integrador - Estrutura inicial, mapeamento de requisitos e documentaçã
 * **Link do Repositório GitHub:** https://github.com/usuario/nome-do-repositorio
 * ## 📊 Painel Interativo — Inteligência Tributária (IPTU Palmas-TO)
 
-👉 **[Acessar o Painel Publicado no Streamlit Cloud](https://paineltributariosintetico.streamlit.appI)**
+👉 **[Acessar o Painel Publicado no Streamlit Cloud]([https://paineltributariosintetico.streamlit.appI](https://paineltributariosintetico.streamlit.app))**
 
 ---
 
